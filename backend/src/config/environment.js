@@ -11,6 +11,7 @@ const envSchema = z.object({
   MONGODB_URI: z
     .string()
     .default("mongodb://127.0.0.1:27017/turfrivalry_dev"),
+  DB_NAME: z.string().default("turfrivalry_dev"),
 
   JWT_ACCESS_SECRET: z.string().default("dev-access-secret-change-me"),
   JWT_REFRESH_SECRET: z.string().default("dev-refresh-secret-change-me"),
