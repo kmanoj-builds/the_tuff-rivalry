@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surface & Border Hierarchy (Stitch Design System) */
+  --color-canvas: #111318;
+  --color-nav: #191d24;
+  --color-card: #20242c;
+  --color-overlay: #282d36;
+  --color-line: #333945;
+  --color-line-subtle: #3e4943;
+
+  /* Text Hierarchy */
+  --color-ink: #f5f7fa;
+  --color-ink-muted: #a7afbc;
+  --color-ink-dim: #7c8594;
+
+  /* Team Identities */
+  --color-team-a: #087f5b;
+  --color-team-a-light: #78d9af;
+  --color-team-b: #e66b22;
+  --color-team-b-light: #ffb693;
+
+  /* Status & Accents */
+  --color-live: #21c58e;
+  --color-orange-cap: #e66b22;
+  --color-purple-cap: #9b6bff;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="256" height="256" fill="none">
+  <rect width="120" height="120" rx="24" fill="#111318"/>
+  <rect x="2" y="2" width="116" height="116" rx="22" stroke="#333945" stroke-width="2"/>
+  <!-- Geometric T -->
+  <path d="M22 30H70L62 44H50V90H36V44H22V30Z" fill="#F5F7FA"/>
+  <!-- Geometric R interlocked with subtle pitch-seam gap -->
+  <path d="M58 48H82C92.4934 48 100 55.5066 100 66C100 73.8 95.2 80.2 88.2 82.6L100 90H83.5L73 82H72V90H58V48ZM72 60V70H81C84.3137 70 87 67.3137 87 65C87 62.6863 84.3137 60 81 60H72Z" fill="#F5F7FA"/>
+  <!-- Subtle dual-team accent bar at base -->
+  <rect x="22" y="96" width="36" height="4" rx="2" fill="#087F5B"/>
+  <rect x="62" y="96" width="36" height="4" rx="2" fill="#E66B22"/>
+</svg>
