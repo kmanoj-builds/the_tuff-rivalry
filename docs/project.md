@@ -10,6 +10,15 @@ Turf Rivalry is a private, mobile-first cricket community platform for one fixed
 
 ### Completed
 
+#### Weekly series management
+
+- Admin can create a weekly series with a date and match count.
+- Team A and Team B participants are selected separately.
+- Match placeholders are generated automatically.
+- Unequal participant counts are supported.
+- Members can view planned and historical series.
+- Participants can be edited before a match starts.
+
 #### Public landing page
 
 - Responsive public landing page implemented.
@@ -47,7 +56,7 @@ Turf Rivalry is a private, mobile-first cricket community platform for one fixed
 
 ## Next major feature
 
-### Teams and Players management
+### Match configuration
 
 Build this next because it is required by series, match configuration, scoring, statistics, and awards.
 

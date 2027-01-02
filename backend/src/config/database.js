@@ -4,7 +4,10 @@ import { env } from "./environment.js";
 export async function connectDatabase() {
   mongoose.set("strictQuery", true);
 
-  await mongoose.connect(env.MONGODB_URI, { dbName: env.DB_NAME });
+  await mongoose.connect(env.MONGODB_URI, {
+    dbName: env.DB_NAME,
+    serverSelectionTimeoutMS: 10000,
+  });
   console.log(`MongoDB connected: ${mongoose.connection.name}`);
 }
 

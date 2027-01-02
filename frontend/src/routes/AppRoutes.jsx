@@ -9,6 +9,8 @@ import { HomePage } from "../features/home/HomePage";
 import { LoginPage } from "../features/auth/LoginPage";
 import { RegisterPage } from "../features/auth/RegisterPage";
 import { SetupPage } from "../features/auth/SetupPage";
+import { TeamsPage } from "../features/teams/TeamsPage";
+import { SeriesPage } from "../features/series/SeriesPage";
 
 function PlaceholderPage({ title, description }) {
   return (
@@ -86,9 +88,9 @@ export function AppRoutes() {
       <Route element={<ProtectedRoute />}>
         <Route element={<AppLayout />}>
           <Route path="/dashboard" element={<DashboardPage />} />
-          <Route path="/series" element={<PlaceholderPage title="Series" />} />
+          <Route path="/series" element={<SeriesPage />} />
           <Route path="/matches" element={<PlaceholderPage title="Matches" />} />
-          <Route path="/players" element={<PlaceholderPage title="Players" />} />
+          <Route path="/players" element={<TeamsPage />} />
           <Route
             path="/stats"
             element={<PlaceholderPage title="Statistics & Awards" />}

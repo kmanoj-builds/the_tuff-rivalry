@@ -11,7 +11,10 @@ async function startServer() {
   try {
     await connectDatabase();
   } catch (error) {
-    console.error("Failed to connect to MongoDB:", error.message);
+    console.error(
+      "Failed to connect to MongoDB. Check MONGODB_URI, Atlas Network Access, and DNS connectivity.",
+      error.message
+    );
     process.exit(1);
   }
 

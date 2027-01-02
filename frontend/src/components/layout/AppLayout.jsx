@@ -1,4 +1,4 @@
-import { Link, Outlet, useNavigate } from "react-router-dom";
+import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { useSelector } from "react-redux";
 import { LogOut, Menu, X } from "lucide-react";
@@ -35,13 +35,15 @@ export function AppLayout() {
 
           <nav className="hidden md:flex items-center gap-5 text-sm text-ink-muted">
             {navItems.map((item) => (
-              <Link
+              <NavLink
                 key={item.to}
                 to={item.to}
-                className="hover:text-ink transition-colors"
+                className={({ isActive }) =>
+                  `transition-colors ${isActive ? "font-semibold text-team-a-light" : "hover:text-ink text-ink-muted"}`
+                }
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
           </nav>
 
@@ -82,14 +84,16 @@ export function AppLayout() {
         <nav className="md:hidden border-b border-line bg-nav px-4 py-3">
           <div className="mx-auto max-w-6xl grid grid-cols-2 gap-2 text-sm">
             {navItems.map((item) => (
-              <Link
+              <NavLink
                 key={item.to}
                 to={item.to}
                 onClick={() => setMobileNavOpen(false)}
-                className="rounded-lg border border-line bg-overlay px-3 py-2.5 text-ink-muted hover:text-ink hover:bg-line/70"
+                className={({ isActive }) =>
+                  `rounded-lg border px-3 py-2.5 ${isActive ? "border-team-a/50 bg-team-a/10 text-team-a-light" : "border-line bg-overlay text-ink-muted hover:text-ink hover:bg-line/70"}`
+                }
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
           </div>
         </nav>
